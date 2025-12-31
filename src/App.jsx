@@ -4,7 +4,7 @@ import ClinicDetails from "./pages/ClinicDetails";
 import ClinicServices from "./pages/ClinicServices";
 import PaymentPage from "./pages/PaymentPage";
 import AppointmentSuccess from "./pages/AppointmentSuccess";
-import HomePage from "./pages/Homepage";
+import HomePage from "./pages/HomePage";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import AboutUs from "./pages/AboutUs";
@@ -47,3 +47,4 @@ function App() {
 }
 
 export default App;
+
