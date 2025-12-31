@@ -1,5 +1,4 @@
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
+
 import clinicImg from "../assets/Ellipse 1111.png";
 
 
@@ -26,7 +25,7 @@ export default function ClinicServices() {
     
   return (
         <>
-        <Navbar/>
+    
     <div className="max-w-7xl mx-auto px-6 py-10">
         
       {/* Breadcrumb */}
@@ -196,7 +195,7 @@ export default function ClinicServices() {
       </div>
       
     </div>
-            <Footer/>
+            
     </>
   );
 }

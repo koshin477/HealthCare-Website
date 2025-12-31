@@ -5,15 +5,14 @@ import {
   FaCcPaypal,
   FaCcAmex,
 } from "react-icons/fa";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
+
 
 const PaymentPage = () => {
   const [openCardForm, setOpenCardForm] = useState(false);
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Navbar />
+      
 
       <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 lg:grid-cols-2 gap-10">
         {/* Add to Cart */}
@@ -179,7 +178,6 @@ const PaymentPage = () => {
         </div>
       </div>
 
-      <Footer />
     </div>
   );
 };

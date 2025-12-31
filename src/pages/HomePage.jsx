@@ -1,6 +1,4 @@
 import React from "react";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
 import { Search, List, Handshake, Building2, Users, CalendarDays, ArrowLeft, ArrowRight, Lock } from "lucide-react";
 import wpImg from "../assets/wp.png";
 import RectangleImg from "../assets/Rectangle.png";
@@ -20,13 +18,13 @@ import doctor2 from "../assets/doctor2.png";
 import doctor3 from "../assets/doctor3.png";
 import doctor4 from "../assets/doctor4.png";
 import { FaWhatsapp } from "react-icons/fa";
+import wpIcon from "../assets/wp.png";
+
 
 
 export default function HomePage() {
   return (
-    
     <main className="font-sans text-gray-800">
-      <Navbar/>
 
       {/* HERO / SEARCH SECTION */}
       <section className="bg-blue-50 py-16">
@@ -47,54 +45,7 @@ the industry's standard dummy
  <div className="absolute left-100  top-2/2 -translate-y-2/2">
  
       {/* Left yellow filter bar */}
-      <div className="relative flex items-center bg-white rounded-lg px-6 py-4 flex-1">
-
       
-      {/* Filters */}
-      <div className="grid grid-cols-3 gap-6">
-        
-        {/* Treatment */}
-          <div>
-          <div className="flex items-center gap-1 text-yellow-600 font-semibold">
-            Treatment
-            <span>▼</span>
-          </div>
-          <p className="text-black-600 font-semibold">Dental Care</p>
-         </div>
-
-        {/* Location */}
-          <div>
-          <div className="flex items-center gap-1  text-yellow-600 font-semibold">
-            Location
-            <span>▼</span>
-          </div>
-          <p className="text-sm font-semibold">Kanpur, U.P.</p>
-         </div>
-
-        {/* Clinic Name */}
-          <div>
-          <div className="flex items-center gap-1  text-yellow-600 font-semibold">
-            Clinic Name
-            <span>▼</span>
-          </div>
-          <p className="text-sm font-semibold">Shiva Clinic Center</p>
-          </div>
-      </div>
-
-      {/* Search button */}
-      <button className="ml-6 bg-black text-white px-6 py-2 rounded-md hover:bg-black-700 whitespace-nowrap">
-        Search Now
-      </button>
-
-      {/* Right WP Image */}
-      <div className=" absolute left-10  top-2/2 -translate-y-2/2">
-      <div className="flex items-center gap-2">
-      <FaWhatsapp className="text-green-500 text-3xl" />
-      <span>Chat with us</span>
-    </div>
-    </div>
-
-  </div>
  </div>
  
 <div className="absolute left-100  top-2/2 -translate-y-2/2">
@@ -141,26 +92,44 @@ the industry's standard dummy
 
        {/* Right WP Image */}
     
-      <div className=" ml-6 flex items-center gap-1">
-      <FaWhatsapp className="text-green-500 text-3xl" />
-      <span>Chat with us</span>
-      </div>
+      
     
   </div>
-</div>
-</div>
+ 
+    </div>
+    
+    </div>
 
           <div className="hidden md:block">
-            <div className="h-0 bg-blue-200" />
-              <div className="flex items-center gap-3">
+            <div>
+              
+              {/* ORIGINAL IMAGE — UNCHANGED */}
               <img
-              src={RectangleImg}
-              alt="Clinic"
-              className="w-300 h-150 full object-cover border"
+                src={RectangleImg}
+                alt="Clinic"
+                className="w-300 h-150 full object-cover border"
               />
-              </div>
-          </div>
+
+              {/* WHATSAPP ICON OVER IMAGE */}
+              <a
+                href="https://wa.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute bottom-3 mr-55 right-3 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition"
+              >
+                <img
+                  src={wpIcon}
+                  alt="WhatsApp"
+                  className="w-6 h-6"
+                />
+              </a>
+
+            </div>
+    </div>
         </div>
+
+
+        
       
       </section>
 
@@ -639,9 +608,7 @@ the industry's standard dummy
           ))}
         </div>
         </div>
-
       </section>
-       <Footer/>
 
     </main>
  

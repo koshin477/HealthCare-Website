@@ -1,11 +1,10 @@
 import React from "react";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
+
 
 export default function AppointmentSuccess() {
   return (
     <>
-      <Navbar />
+      
 
       {/* Main Content */}
       <main className="min-h-[70vh] flex flex-col items-center justify-center text-center px-4">
@@ -43,7 +42,7 @@ export default function AppointmentSuccess() {
         </p>
       </main>
 
-      <Footer />
+    
     </>
   );
 }

@@ -1,8 +1,6 @@
 import { useState } from "react";
-import Navbar from "../components/Navbar";
 import ImageGallery from "../components/ImageGallery";
 import WorkingHours from "../components/WorkingHours";
-import Footer from "../components/Footer";
 import clinicImg from "../assets/Ellipse 1111.png";
 
 const ClinicDetails = () => {
@@ -17,8 +15,7 @@ const ClinicDetails = () => {
 
   return (
     <>
-      <Navbar />
-
+    
       <main className="max-w-7xl mx-auto px-6 py-8">
         {/* Breadcrumb */}
         <p className="text-sm text-gray-400">Home / Clinic detail</p>
@@ -156,7 +153,6 @@ Euismod integer nulla in eget sit. Pretium gravida habitant non tincidunt magna 
         </div>
       </main>
 
-      <Footer />
     </>
   );
 };

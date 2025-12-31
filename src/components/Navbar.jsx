@@ -10,8 +10,8 @@ const Navbar = () => {
           <a href="http://localhost:5173/#">Home</a>
           <a href="http://localhost:5173/clinic#">Clinics</a>
           <a href="http://localhost:5173/services#">Services</a>
-          <a href="#">About us</a>
-          <a href="#">Contact us</a>
+          <a href="http://localhost:5173/about#">About us</a>
+          <a href="http://localhost:5173/contact#">Contact us</a>
         </nav>
 
         {/* USE IMPORTED IMAGE */}

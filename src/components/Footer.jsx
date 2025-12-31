@@ -64,8 +64,8 @@ morbi aliquet tristique et accumsan.
           <li><a href="#">Careers</a></li>
           <li><a href="#">Blog</a></li>
           <li><a href="#">Advertise with Us</a></li>
-          <li><a href="#">About us</a></li>
-          <li> <a href="#">Contact us</a></li>
+          <li><a href="http://localhost:5173/about#">About us</a></li>
+          <li> <a href="http://localhost:5173/contact#">Contact us</a></li>
 
           </ul>
 
