@@ -158,3 +158,7 @@ Euismod integer nulla in eget sit. Pretium gravida habitant non tincidunt magna 
 };
 
 export default ClinicDetails;
+
+
+
+
