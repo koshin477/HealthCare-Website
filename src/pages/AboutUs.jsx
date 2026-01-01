@@ -1,6 +1,6 @@
 import React from "react";
 
-import aboutImage from "../assets/about.png";
+import aboutImage from "../assets/About.png";
 import doctorIcon from "../assets/doctor.png";
 import departmentIcon from "../assets/department.png";
 import patientIcon from "../assets/patient.png";
