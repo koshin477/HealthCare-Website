@@ -9,7 +9,7 @@ export default function Signup() {
         <div className="w-full max-w-5xl  bg-white rounded-2xl shadow-md overflow-hidden grid grid-cols-1 md:grid-cols-2">
 
           {/* LEFT IMAGE SECTION */}
-          <div className="hidden md:flex relative">
+          <div className="hidden h-150 md:flex mt-10 relative">
             <img
               src={signupImage}
               alt="Clinic"

@@ -1,6 +1,5 @@
 import RectangleImg from "../assets/Rectangle.png";
 import { FiChevronDown } from "react-icons/fi";
-import wpIcon from "../assets/wp.png";
 
 export default function HeroSection() {
   return (
@@ -68,15 +67,7 @@ export default function HeroSection() {
             className="w-300 h-150 object-cover border"
           />
 
-          {/* WhatsApp Icon */}
-          <a
-            href="https://wa.me/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="absolute bottom-10 right-3 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition"
-          >
-            <img src={wpIcon} alt="WhatsApp" className="w-6 h-6" />
-          </a>
+       
         </div>
 
         {/* ---------------- MOBILE / TABLET ---------------- */}
@@ -120,15 +111,7 @@ export default function HeroSection() {
               className="w-full max-w-sm h-auto object-cover border"
             />
 
-            {/* WhatsApp Icon */}
-            <a
-              href="https://wa.me/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="absolute bottom-4 right-10 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition"
-            >
-              <img src={wpIcon} alt="WhatsApp" className="w-6 h-6" />
-            </a>
+       
           </div>
         </div>
 

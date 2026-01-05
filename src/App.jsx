@@ -11,17 +11,20 @@ import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
+import FloatingWhatsApp from "./components/FloatingWhatsApp"; // ✅ ADD
 
 const Layout = ({ children }) => {
   const location = useLocation();
   const hideLayout =
     location.pathname === "/login" ||
     location.pathname === "/signup";
+
   return (
     <>
       {!hideLayout && <Navbar />}
       {children}
       {!hideLayout && <Footer />}
+      {!hideLayout && <FloatingWhatsApp />} 
     </>
   );
 };
@@ -39,7 +42,7 @@ function App() {
           <Route path="/payment" element={<PaymentPage />} />
           <Route path="/appointment" element={<AppointmentSuccess />} />
           <Route path="/about" element={<AboutUs />} />
-          <Route path="/contact" element={<ContactUs/>} />
+          <Route path="/contact" element={<ContactUs />} />
         </Routes>
       </Layout>
     </BrowserRouter>
@@ -47,4 +50,3 @@ function App() {
 }
 
 export default App;
-
