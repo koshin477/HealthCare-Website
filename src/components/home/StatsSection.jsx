@@ -1,8 +1,8 @@
 import { Building2, Users, CalendarDays } from "lucide-react";
-import cbcLogo from "../assets/cbc.png";
-import ctvLogo from "../assets/ctv.png";
-import globalLogo from "../assets/global.png";
-import cityNewsLogo from "../assets/citynews.png";
+import cbcLogo from "/src/assets/cbc.png";
+import ctvLogo from "/src/assets/ctv.png";
+import globalLogo from "/src/assets/global.png";
+import cityNewsLogo from "/src/assets/citynews.png";
 
 export default function StatsSection() {
   return (

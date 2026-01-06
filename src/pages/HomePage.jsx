@@ -1,12 +1,12 @@
 
-import HeroSection from "../components/HeroSection";
-import SpecialtySection from "../components/SpecialtySection";
-import HowItWorks from "../components/HowItWorks";
-import StatsSection from "../components/StatsSection";
-import ClinicSection from "../components/ClinicSection";
-import DoctorsSection from "../components/DoctorsSection";
-import TestimonialSection from "../components/TestimonialSection";
-import Newsletter from "../components/Newsletter";
+import HeroSection from "../components/home/HeroSection";
+import SpecialtySection from "../components/home/SpecialtySection";
+import HowItWorks from "../components/home/HowItWorks";
+import StatsSection from "../components/home/StatsSection";
+import ClinicSection from "../components/home/ClinicSection";
+import DoctorsSection from "../components/home/DoctorsSection";
+import TestimonialSection from "../components/home/TestimonialSection";
+import Newsletter from "../components/home/Newsletter";
 
 
 

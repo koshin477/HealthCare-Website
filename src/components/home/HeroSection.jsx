@@ -1,4 +1,4 @@
-import RectangleImg from "../assets/Rectangle.png";
+import RectangleImg from "/src/assets/Rectangle.png";
 import { FiChevronDown } from "react-icons/fi";
 
 export default function HeroSection() {
@@ -22,7 +22,7 @@ export default function HeroSection() {
             the industry's standard dummy
           </p>
 
-          {/* ---------------- DESKTOP FILTER CARD ---------------- */}
+          {/* DESKTOP FILTER CARD  */}
           <div className="hidden md:flex absolute left-1/2 top-[77%] -translate-x-1/2
             bg-white rounded-lg px-6 py-4 flex-row items-center shadow-lg z-20 gap-6 w-auto max-w-4xl"
           >
@@ -57,8 +57,6 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* ---------------- RIGHT IMAGE ---------------- */}
-
         {/* Desktop Image */}
         <div className="hidden md:block relative">
           <img
@@ -70,7 +68,7 @@ export default function HeroSection() {
        
         </div>
 
-        {/* ---------------- MOBILE / TABLET ---------------- */}
+        {/* MOBILE */}
         <div className="md:hidden flex flex-col gap-4 w-full">
 
           {/* Mobile Filter Card */}
@@ -97,7 +95,6 @@ export default function HeroSection() {
                 <p className="font-semibold text-sm">Shiva Clinic Center</p>
               </div>
             </div>
-
             <button className="bg-black text-white px-4 py-2 rounded-md w-full">
               Search Now
             </button>
@@ -110,9 +107,8 @@ export default function HeroSection() {
               alt="Clinic"
               className="w-full max-w-sm h-auto object-cover border"
             />
-
-       
           </div>
+
         </div>
 
       </div>

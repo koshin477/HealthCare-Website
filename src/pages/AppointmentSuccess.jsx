@@ -1,36 +1,27 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { FiCheck } from "react-icons/fi"; // Feather check icon
+
 
 export default function AppointmentSuccess() {
   return (
     <main className="min-h-[70vh] flex flex-col items-center justify-center text-center px-4 sm:px-6">
       
       {/* Success Icon */}
-      <div className="relative mb-8">
-        <div
-          className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-yellow-400 
-                     flex items-center justify-center shadow-lg
-                     transition-transform duration-300 hover:scale-105"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            className="w-8 h-8 sm:w-10 sm:h-10 text-white"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={3}
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M5 13l4 4L19 7"
-            />
-          </svg>
-        </div>
+     <div className="relative mb-8">
+  <div
+    className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-yellow-400 
+               flex items-center justify-center shadow-lg
+               transition-transform duration-300 hover:scale-105"
+  >
+    {/* React Icon */}
+    <FiCheck className="w-8 h-8 sm:w-10 sm:h-10 text-white" />
+  </div>
 
-        {/* Outer Ring */}
-        <div className="absolute inset-0 rounded-full border-4 border-yellow-200 animate-pulse"></div>
-      </div>
+  {/* Outer Ring */}
+  <div className="absolute inset-0 rounded-full border-4 border-yellow-200 animate-pulse"></div>
+</div>
+
 
       {/* Text */}
       <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
@@ -45,7 +36,6 @@ export default function AppointmentSuccess() {
       {/* Buttons */}
       <div className="flex flex-col sm:flex-row gap-4">
         
-        {/* Home Button */}
         <Link to="/">
           <button
             className="px-6 py-3 rounded-lg bg-yellow-400 text-white font-semibold
@@ -56,7 +46,7 @@ export default function AppointmentSuccess() {
           </button>
         </Link>
 
-        {/* Book Again Button */}
+    
         <Link to="/appointment">
           <button
             className="px-6 py-3 rounded-lg border border-yellow-400 text-yellow-500 font-semibold

@@ -9,7 +9,7 @@ export default function Login() {
       <main className="min-h-[80vh] flex items-center justify-center px-4 bg-gray-50">
         <div className="w-full max-w-5xl bg-white rounded-2xl shadow-md overflow-hidden grid grid-cols-1 md:grid-cols-2">
 
-          {/* LEFT IMAGE SECTION */}
+        
           <div className="hidden md:flex relative">
             <img
               src={leftImage}
@@ -17,7 +17,6 @@ export default function Login() {
               className="w-full h-full object-cover"
             />
 
-            {/* Overlay */}
             <div className="absolute inset-0 bg-black/40 flex flex-col justify-end p-8">
               <h2 className="text-white text-3xl font-semibold mb-2">
                 Your Health, Our Priority
@@ -28,7 +27,6 @@ export default function Login() {
             </div>
           </div>
 
-          {/* RIGHT LOGIN FORM */}
           <div className="p-8 md:p-10 flex flex-col justify-center">
             <h1 className="text-3xl font-semibold mb-1">
               Welcome Back 👋
@@ -37,7 +35,7 @@ export default function Login() {
               Login to continue booking appointments
             </p>
 
-            {/* Email */}
+
             <div className="mb-4">
               <label className="text-sm text-gray-600">Email</label>
               <input
@@ -47,7 +45,7 @@ export default function Login() {
               />
             </div>
 
-            {/* Password */}
+ 
             <div className="mb-2">
               <label className="text-sm text-gray-600">Password</label>
               <input
@@ -57,7 +55,7 @@ export default function Login() {
               />
             </div>
 
-            {/* Forgot password */}
+   
             <div className="text-right mb-6">
               <Link
                 to="/forgot-password"
@@ -67,12 +65,12 @@ export default function Login() {
               </Link>
             </div>
 
-            {/* Button */}
+
             <button className="w-full bg-black text-white py-3 rounded-xl font-medium hover:opacity-90 transition mb-4">
               Login
             </button>
 
-            {/* Signup */}
+
             <p className="text-sm text-center text-gray-500">
               Don’t have an account?{" "}
               <Link

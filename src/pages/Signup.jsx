@@ -36,7 +36,7 @@ export default function Signup() {
               Sign up to get started with your healthcare journey
             </p>
 
-            {/* Full Name */}
+        
             <div className="mb-4">
               <label className="text-sm text-gray-600">Full Name</label>
               <input
@@ -46,7 +46,7 @@ export default function Signup() {
               />
             </div>
 
-            {/* Email */}
+     
             <div className="mb-4">
               <label className="text-sm text-gray-600">Email</label>
               <input
@@ -56,7 +56,6 @@ export default function Signup() {
               />
             </div>
 
-            {/* Password */}
             <div className="mb-6">
               <label className="text-sm text-gray-600">Password</label>
               <input
@@ -66,12 +65,12 @@ export default function Signup() {
               />
             </div>
 
-            {/* Sign Up Button */}
+  
             <button className="w-full bg-black text-white py-3 rounded-xl font-medium hover:opacity-90 transition mb-4">
               Sign Up
             </button>
 
-            {/* Login link */}
+      
             <p className="text-sm text-center text-gray-500">
               Already have an account?{" "}
               <Link
